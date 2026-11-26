@@ -47,16 +47,6 @@ def ask_minutes():
                 return minutes
             else:
                 print("Duration cannot be negative and more than 2 days. Please try again.")
-            
-            """
-            if minutes >= 0:
-                return minutes
-            if minutes > 2880: #not more than 2 days
-                print ('Cannot be stayed more than 2 days.')
-                break
-            else:
-                print("Duration cannot be negative. Please try again.")
-            """
         except ValueError:
             print("Invalid input. Please enter a valid number.")
 
